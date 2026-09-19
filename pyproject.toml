@@ -27,8 +27,8 @@ pose_visualize = "bisindo_reproduction.visualization.cli:main"
 reduce_pose = "bisindo_reproduction.processing.reduction_cli:main"
 interpolate_pose = "bisindo_reproduction.processing.interpolation_cli:main"
 normalize_pose = "bisindo_reproduction.processing.normalization_cli:main"
-process_poses = "bisindo_reproduction.processing.cli:main"
 evaluate_bisindo = "bisindo_reproduction.evaluation.cli:main"
+process_poses = "bisindo_reproduction.processing.cli:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}

@@ -57,6 +57,18 @@ made that is not explicit in the thesis.
   30 fps. No zero-distance fallback was added because the thesis does not
   specify one.
 
+## Stage 5 implementation notes
+
+- The metric functions use strict `confidence > theta` with the thesis
+  default `theta=0.5`, person zero, and the first two coordinate dimensions
+  for kinematic metrics. Empty valid-pair/triple cases return the listed zero
+  defaults.
+- On the paired `a.pose` one-video gate, raw→processed values were CR
+  `0.9652778 -> 0.9887640`, temporal consistency loss
+  `217.3146707 -> 0.0019562`, mean velocity
+  `4.0520788 -> 0.0142681`, and mean acceleration
+  `2.7909612 -> 0.0091663`. These values are validation observations only.
+
 ## Scientific discrepancies already identified
 
 1. The thesis alternates between 128 and 110 face-contour points in the

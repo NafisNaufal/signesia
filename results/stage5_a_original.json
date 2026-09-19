@@ -1,0 +1,26 @@
+{
+  "completeness_rate": 0.9652777777777778,
+  "cr_per_component": {
+    "FACE_LANDMARKS": 1.0,
+    "LEFT_HAND_LANDMARKS": 1.0,
+    "POSE_LANDMARK": 0.696969696969697,
+    "POSE_WORLD_LANDMARKS": 0.696969696969697,
+    "RIGHT_HAND_LANDMARKS": 1.0,
+    "overall": 0.9652777777777778
+  },
+  "file": "a.pose",
+  "fps": 30.0,
+  "jitteriest_landmark_idx": 517,
+  "max_acceleration": 167.45719860704517,
+  "max_velocity": 302.74528540796,
+  "mean_acceleration": 2.7909612168425664,
+  "mean_velocity": 4.0520787590037886,
+  "n_frames": 35,
+  "n_landmarks": 576,
+  "n_valid_acceleration_triples": 18348,
+  "n_valid_velocity_pairs": 18904,
+  "p95_acceleration": 9.078917440070155,
+  "std_acceleration": 8.30638576543132,
+  "std_velocity": 14.173754916261716,
+  "temporal_consistency_loss": 217.31467069542288
+}
