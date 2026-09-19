@@ -17,6 +17,7 @@ data.zip
 results/*.log
 results/.cache/
 results/*.png
+results/*.jsonl
 
 # macOS metadata.
 .DS_Store

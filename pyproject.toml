@@ -23,11 +23,13 @@ test = [
 
 [project.scripts]
 video_to_pose = "bisindo_reproduction.extraction.cli:main"
+extract_dataset = "bisindo_reproduction.extraction.dataset:main"
 pose_visualize = "bisindo_reproduction.visualization.cli:main"
 reduce_pose = "bisindo_reproduction.processing.reduction_cli:main"
 interpolate_pose = "bisindo_reproduction.processing.interpolation_cli:main"
 normalize_pose = "bisindo_reproduction.processing.normalization_cli:main"
 evaluate_bisindo = "bisindo_reproduction.evaluation.cli:main"
+evaluate_dataset = "bisindo_reproduction.evaluation.dataset:main"
 process_poses = "bisindo_reproduction.processing.cli:main"
 
 [tool.setuptools]
