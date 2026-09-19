@@ -37,6 +37,16 @@ made that is not explicit in the thesis.
   `(35, 1, 178, 3)` with confidence shape `(35, 1, 178)`. No interpolation or
   normalization was applied at this stage.
 
+## Stage 3 implementation notes
+
+- The interpolation implementation was checked against the upstream
+  `pose-format` `NumPyPoseBody.interpolate` source for randomized arrays and
+  matched its coordinates and interpolated confidence values numerically.
+- The real reduced `a.mp4` sequence preserved 35 frames and 30 fps under the
+  thesis default `new_fps=pose.body.fps`. Synthetic tests cover internal and
+  boundary missing values; the clip itself has no zero-confidence component
+  samples to fill.
+
 ## Scientific discrepancies already identified
 
 1. The thesis alternates between 128 and 110 face-contour points in the

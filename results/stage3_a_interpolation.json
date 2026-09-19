@@ -1,0 +1,10 @@
+{
+  "input": "data/pose_processed/a.pose",
+  "input_fps": 30.0,
+  "input_frames": 35,
+  "kind": "cubic",
+  "landmarks": 178,
+  "output": "data/pose_processed/a_interpolated.pose",
+  "output_fps": 30.0,
+  "output_frames": 35
+}
