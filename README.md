@@ -34,3 +34,23 @@ later stage until the preceding one has passed its one-video checks.
 
 Generated pose data under `data/` is local and ignored by Git. Source videos
 are not part of the repository history.
+
+## uv commands
+
+    uv sync --extra test
+    uv run pytest -q
+
+Raw extraction for one video:
+
+    uv run video_to_pose -i data/videos/a.mp4 -o data/pose_original/a.pose
+
+Full dataset extraction and processing:
+
+    uv run extract_dataset data/videos data/pose_original --force --summary results/raw_extraction_summary.json
+    uv run process_poses data/pose_original data/pose_processed --interpolate --force --summary results/processing_summary.json
+    uv run evaluate_dataset --original data/pose_original --processed data/pose_processed --output-dir results
+    uv run python scripts/write_reproduction_differences.py
+
+The dataset runners sort filenames, skip valid existing outputs on reruns,
+isolate per-file failures, and write JSONL logs under `results/`. Use `--force`
+only when intentionally regenerating an existing stage.
