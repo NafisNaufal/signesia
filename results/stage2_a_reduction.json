@@ -1,0 +1,26 @@
+{
+  "fps": 30.0,
+  "frames": 35,
+  "input": "data/pose_original/a.pose",
+  "input_landmarks": 576,
+  "output": "data/pose_processed/a.pose",
+  "output_components": [
+    {
+      "name": "POSE_LANDMARK",
+      "points": 8
+    },
+    {
+      "name": "FACE_LANDMARKS",
+      "points": 128
+    },
+    {
+      "name": "LEFT_HAND_LANDMARKS",
+      "points": 21
+    },
+    {
+      "name": "RIGHT_HAND_LANDMARKS",
+      "points": 21
+    }
+  ],
+  "output_landmarks": 178
+}

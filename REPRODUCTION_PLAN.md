@@ -543,7 +543,8 @@ The next work should be performed only after this plan is reviewed:
    deterministic order with resume/skip/failure logging, then produce paired
    results and a separate difference report.
 
-Stage 1 has passed its one-video gate on `data/videos/a.mp4`: raw extraction
-produced 35 frames with shape `(35, 1, 576, 3)`, matching confidence shape
-`(35, 1, 576)`, and a visual overlay was inspected. The remaining gates are
-still pending and must not be skipped.
+Stages 1 and 2 have passed their one-video gates on `data/videos/a.mp4`:
+raw extraction produced 35 frames with shape `(35, 1, 576, 3)`, and the
+literal reduction produced `(35, 1, 178, 3)` with confidence shape
+`(35, 1, 178)`. Raw and reduced overlays were inspected; interpolation,
+normalization, evaluation, and dataset gates remain pending.

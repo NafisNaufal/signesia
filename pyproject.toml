@@ -24,6 +24,7 @@ test = [
 [project.scripts]
 video_to_pose = "bisindo_reproduction.extraction.cli:main"
 pose_visualize = "bisindo_reproduction.visualization.cli:main"
+reduce_pose = "bisindo_reproduction.processing.reduction_cli:main"
 process_poses = "bisindo_reproduction.processing.cli:main"
 evaluate_bisindo = "bisindo_reproduction.evaluation.cli:main"
 

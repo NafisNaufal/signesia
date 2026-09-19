@@ -27,6 +27,16 @@ made that is not explicit in the thesis.
   30 fps produced 35 frames of shape `(35, 1, 576, 3)` and confidence shape
   `(35, 1, 576)`. No whole component was missing in that clip.
 
+## Stage 2 implementation notes
+
+- The reduction uses the literal 128 face indices listed in Tabel 5.30 and
+  therefore produces `8 + 128 + 21 + 21 = 178` points. The thesis prose that
+  calls the same list 110 points remains an unresolved source contradiction;
+  no indices were removed to force the prose count.
+- The real `a.mp4` reduction preserved 35 frames and 30 fps, and produced
+  `(35, 1, 178, 3)` with confidence shape `(35, 1, 178)`. No interpolation or
+  normalization was applied at this stage.
+
 ## Scientific discrepancies already identified
 
 1. The thesis alternates between 128 and 110 face-contour points in the
