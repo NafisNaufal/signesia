@@ -69,6 +69,24 @@ made that is not explicit in the thesis.
   `4.0520788 -> 0.0142681`, and mean acceleration
   `2.7909612 -> 0.0091663`. These values are validation observations only.
 
+## Dataset implementation notes
+
+- Full raw extraction completed for all 1,033 videos: 81,566 total frames,
+  1,033 successful files, 0 failures, and every raw coordinate shape had 576
+  landmarks. Whole-component missing-frame totals were face 189, left hand
+  9,478, pose 9, pose world 9, and right hand 4,772.
+- Full processing with interpolation enabled completed for all 1,033 files:
+  81,566 output frames, 178 landmarks per frame, 0 failures, and no frame
+  count changes. The paired evaluator produced results/per_file.csv and
+  results/summary.json.
+- Dataset means were raw to processed CR 0.9567351 -> 0.9783967, temporal
+  consistency loss 265.1256630 -> 0.0029552, mean velocity
+  5.8460154 -> 0.0197583, and mean acceleration 4.3563792 -> 0.0152034.
+  The reference comparison is in REPRODUCTION_DIFFERENCES.md; no parameter
+  was tuned toward it.
+- Resume checks skipped one valid raw output and all 1,033 valid processed
+  outputs without regeneration.
+
 ## Scientific discrepancies already identified
 
 1. The thesis alternates between 128 and 110 face-contour points in the

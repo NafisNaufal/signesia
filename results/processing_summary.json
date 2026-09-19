@@ -1,0 +1,12 @@
+{
+  "failed": 0,
+  "failures": [],
+  "input_dir": "data/pose_original",
+  "input_files": 1033,
+  "interpolate": true,
+  "log": "results/processing_log.jsonl",
+  "output_dir": "data/pose_processed",
+  "skipped": 0,
+  "succeeded": 1033,
+  "total_output_frames": 81566
+}

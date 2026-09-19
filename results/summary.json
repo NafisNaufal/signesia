@@ -1,0 +1,188 @@
+{
+  "cr_decreased_or_unchanged_files": 75,
+  "cr_improved_files": 958,
+  "cr_per_component": {
+    "face_landmarks": {
+      "delta_mean": 0.0019974921564829273,
+      "original": {
+        "mean": 0.9979012056544655,
+        "std": 0.01867764102683473
+      },
+      "processed": {
+        "mean": 0.9998986978109484,
+        "std": 0.0011446093673743117
+      }
+    },
+    "left_hand_landmarks": {
+      "delta_mean": 0.0578055673741662,
+      "original": {
+        "mean": 0.8806687814542243,
+        "std": 0.24335181308615636
+      },
+      "processed": {
+        "mean": 0.9384743488283905,
+        "std": 0.20075398939824837
+      }
+    },
+    "overall": {
+      "delta_mean": 0.021661646376717747,
+      "original": {
+        "mean": 0.9567350739219241,
+        "std": 0.01966256377690011
+      },
+      "processed": {
+        "mean": 0.9783967202986419,
+        "std": 0.02906873028202583
+      }
+    },
+    "pose_landmark": {
+      "delta_mean": 0.06098439009325218,
+      "original": {
+        "mean": 0.6930241548498206,
+        "std": 0.02606609617006622
+      },
+      "processed": {
+        "mean": 0.7540085449430728,
+        "std": 0.053302341378311045
+      }
+    },
+    "pose_world_landmarks": {
+      "delta_mean": null,
+      "original": {
+        "mean": 0.6930241548498206,
+        "std": 0.02606609617006622
+      },
+      "processed": {
+        "mean": null,
+        "std": null
+      }
+    },
+    "right_hand_landmarks": {
+      "delta_mean": 0.028550166966879398,
+      "original": {
+        "mean": 0.9441904620053148,
+        "std": 0.09675971871388578
+      },
+      "processed": {
+        "mean": 0.9727406289721942,
+        "std": 0.07384436364714828
+      }
+    }
+  },
+  "ltc_improved_files": 1033,
+  "metrics": {
+    "completeness_rate": {
+      "delta_mean": 0.021661646376717747,
+      "original": {
+        "mean": 0.9567350739219241,
+        "std": 0.01966256377690011
+      },
+      "processed": {
+        "mean": 0.9783967202986419,
+        "std": 0.02906873028202583
+      }
+    },
+    "max_acceleration": {
+      "delta_mean": -323.45720308205773,
+      "original": {
+        "mean": 324.06407918952965,
+        "std": 167.3621813807594
+      },
+      "processed": {
+        "mean": 0.6068761074719037,
+        "std": 0.27622695779693984
+      }
+    },
+    "max_velocity": {
+      "delta_mean": -317.6330400463593,
+      "original": {
+        "mean": 318.26652783192054,
+        "std": 107.82456969376007
+      },
+      "processed": {
+        "mean": 0.6334877855611984,
+        "std": 0.29957379210698526
+      }
+    },
+    "mean_acceleration": {
+      "delta_mean": -4.34117582787375,
+      "original": {
+        "mean": 4.356379242590445,
+        "std": 1.604131754803332
+      },
+      "processed": {
+        "mean": 0.015203414716695191,
+        "std": 0.005476807173118634
+      }
+    },
+    "mean_velocity": {
+      "delta_mean": -5.826257173513297,
+      "original": {
+        "mean": 5.846015449244463,
+        "std": 2.397890826352812
+      },
+      "processed": {
+        "mean": 0.01975827573116615,
+        "std": 0.006994687357847949
+      }
+    },
+    "p95_acceleration": {
+      "delta_mean": -14.088924597610815,
+      "original": {
+        "mean": 14.160108622047604,
+        "std": 7.175298156215075
+      },
+      "processed": {
+        "mean": 0.07118402443678958,
+        "std": 0.03006150197159992
+      }
+    },
+    "std_acceleration": {
+      "delta_mean": -11.562595000767626,
+      "original": {
+        "mean": 11.599081255006137,
+        "std": 4.446365800271365
+      },
+      "processed": {
+        "mean": 0.03648625423851054,
+        "std": 0.014162101805085689
+      }
+    },
+    "std_velocity": {
+      "delta_mean": -14.405195440593381,
+      "original": {
+        "mean": 14.452010321129693,
+        "std": 4.044834711853946
+      },
+      "processed": {
+        "mean": 0.04681488053631131,
+        "std": 0.01801692879665661
+      }
+    },
+    "temporal_consistency_loss": {
+      "delta_mean": -265.1227077911844,
+      "original": {
+        "mean": 265.1256629874559,
+        "std": 168.6464413095034
+      },
+      "processed": {
+        "mean": 0.0029551962715034675,
+        "std": 0.005199179851964746
+      }
+    }
+  },
+  "original_dir": "data/pose_original",
+  "original_failures": [],
+  "original_files": 1033,
+  "outputs": {
+    "per_file_csv": "results/per_file.csv",
+    "summary_json": "results/summary.json"
+  },
+  "paired_files": 1033,
+  "processed_dir": "data/pose_processed",
+  "processed_failures": [],
+  "processed_files": 1033,
+  "theta": 0.5,
+  "unpaired_original": [],
+  "unpaired_processed": []
+}

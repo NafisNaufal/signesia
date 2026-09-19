@@ -1,7 +1,7 @@
 # BISINDO Skripsi Reproduction Plan
 
-Status: specification frozen; Stage 1 raw extraction and visual validation are
-implemented. Later processing/evaluation stages remain to be reproduced.
+Status: specification frozen; all staged implementations and the 1,033-video
+dataset run are complete. Measured differences are reported separately.
 
 This plan treats `docs/Skripsi.pdf` as the authoritative source. Page numbers
 below are the printed thesis page numbers; the PDF page index is 12 pages
@@ -548,4 +548,5 @@ raw extraction produced 35 frames with shape `(35, 1, 576, 3)`, and the
 literal reduction produced `(35, 1, 178, 3)` with confidence shape
 `(35, 1, 178)`. Raw and reduced overlays were inspected; interpolation and
 shoulder normalization have now passed their one-video and synthetic gates.
-Evaluation and dataset gates remain pending.
+Evaluation and dataset gates have passed: all 1,033 raw files and all 1,033
+processed files were generated, paired, and evaluated.
