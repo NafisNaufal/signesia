@@ -1,0 +1,16 @@
+{
+  "fps": 30.0,
+  "frames": 35,
+  "height": 1080,
+  "input": "data/videos/a.mp4",
+  "landmarks": 576,
+  "missing_components": {
+    "FACE_LANDMARKS": 0,
+    "LEFT_HAND_LANDMARKS": 0,
+    "POSE_LANDMARK": 0,
+    "POSE_WORLD_LANDMARKS": 0,
+    "RIGHT_HAND_LANDMARKS": 0
+  },
+  "output": "data/pose_original/a.pose",
+  "width": 1920
+}

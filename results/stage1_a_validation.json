@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "confidence_shape_is_valid": true,
+    "coordinate_shape_is_valid": true,
+    "dimensions_match_video": true,
+    "fps_matches_video": true,
+    "frame_count_matches": true,
+    "landmark_count_is_576": true
+  },
+  "confidence_shape": [
+    35,
+    1,
+    576
+  ],
+  "data_shape": [
+    35,
+    1,
+    576,
+    3
+  ],
+  "landmark_count": 576,
+  "pose": "data/pose_original/a.pose",
+  "pose_dimensions": [
+    1920,
+    1080
+  ],
+  "pose_fps": 30.0,
+  "pose_frames": 35,
+  "valid": true,
+  "video": "data/videos/a.mp4",
+  "video_dimensions": [
+    1920,
+    1080
+  ],
+  "video_fps": 30.0,
+  "video_frames": 35,
+  "zero_confidence_values": 0
+}

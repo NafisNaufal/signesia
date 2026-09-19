@@ -16,6 +16,7 @@ data.zip
 # Generated logs/cache files; keep checked-in reports only when intentionally added.
 results/*.log
 results/.cache/
+results/*.png
 
 # macOS metadata.
 .DS_Store

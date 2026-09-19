@@ -1,7 +1,7 @@
 # BISINDO Skripsi Reproduction Plan
 
-Status: specification extraction only. No extraction, processing, evaluation,
-dependency installation, or other implementation has been started.
+Status: specification frozen; Stage 1 raw extraction and visual validation are
+implemented. Later processing/evaluation stages remain to be reproduced.
 
 This plan treats `docs/Skripsi.pdf` as the authoritative source. Page numbers
 below are the printed thesis page numbers; the PDF page index is 12 pages
@@ -16,8 +16,8 @@ Authoritative source found:
   BISINDO Berbasis Skeleton Menggunakan MediaPipe Holistic untuk Mendukung
   Pengembangan Sistem Sign Language Production*.
 - The workspace currently contains 1,033 `.mp4` files under `data/videos/`.
-- `data/pose_original/`, `data/pose_processed/`, `src/`, and `tests/` do not
-  exist yet.
+- `data/pose_original/`, `data/pose_processed/`, `src/`, and `tests/` are now
+  present; generated pose data remains local and ignored by Git.
 
 The high-level target is explicitly stated in the abstract and methodology:
 1,033 BISINDO videos -> MediaPipe Holistic 0.10.21 -> 576 raw landmarks ->
@@ -543,4 +543,7 @@ The next work should be performed only after this plan is reviewed:
    deterministic order with resume/skip/failure logging, then produce paired
    results and a separate difference report.
 
-No implementation code is written in this specification stage.
+Stage 1 has passed its one-video gate on `data/videos/a.mp4`: raw extraction
+produced 35 frames with shape `(35, 1, 576, 3)`, matching confidence shape
+`(35, 1, 576)`, and a visual overlay was inspected. The remaining gates are
+still pending and must not be skipped.

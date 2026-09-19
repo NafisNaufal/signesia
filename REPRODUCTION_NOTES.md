@@ -13,7 +13,19 @@ made that is not explicit in the thesis.
 - Selected runtime: uv-managed CPython 3.10.20 already available on the
   machine. This is an environment-management deviation only; the Python
   language target remains 3.10.
-- Dependency compatibility will be recorded after the isolated import check.
+- Verified dependency set through `uv run`: MediaPipe 0.10.21, OpenCV 4.11.0,
+  NumPy 1.26.4, and SciPy 1.15.3 import successfully under CPython 3.10.20.
+
+## Stage 1 implementation notes
+
+- MediaPipe 0.10.21 exposes the result fields as lower-case attributes
+  (`pose_landmarks`, `face_landmarks`, `left_hand_landmarks`,
+  `right_hand_landmarks`, and `pose_world_landmarks`). The thesis listings use
+  an older/capitalized presentation, so the reproduction uses the installed
+  API names while preserving the thesis component order and counts.
+- The first real-video gate was run on `data/videos/a.mp4`: 35 input frames at
+  30 fps produced 35 frames of shape `(35, 1, 576, 3)` and confidence shape
+  `(35, 1, 576)`. No whole component was missing in that clip.
 
 ## Scientific discrepancies already identified
 
