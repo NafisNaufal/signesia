@@ -84,6 +84,10 @@ def _summary_metric(rows: list[dict[str, Any]], key: str) -> dict[str, float | N
     return {"original": original_stats, "processed": processed_stats, "delta_mean": delta}
 
 
+def _summary_component_cr(rows: list[dict[str, Any]], component_key: str) -> dict[str, float | None]:
+    return _summary_metric(rows, f"cr_{component_key}")
+
+
 def evaluate_paired_dataset(
     original_dir: str | Path,
     processed_dir: str | Path,
@@ -114,6 +118,14 @@ def evaluate_paired_dataset(
     ]
     cr_improved = sum(row.get("cr_improved") is True for row in rows)
     ltc_improved = sum(row.get("ltc_improved") is True for row in rows)
+    component_keys = sorted(
+        {
+            key.removeprefix("orig_cr_")
+            for row in rows
+            for key in row
+            if key.startswith("orig_cr_")
+        }
+    )
     summary: dict[str, Any] = {
         "theta": theta,
         "original_dir": str(original_dir),
@@ -129,6 +141,9 @@ def evaluate_paired_dataset(
         "cr_decreased_or_unchanged_files": len(rows) - cr_improved,
         "ltc_improved_files": ltc_improved,
         "metrics": {key: _summary_metric(rows, key) for key in metric_keys},
+        "cr_per_component": {
+            key: _summary_component_cr(rows, key) for key in component_keys
+        },
         "outputs": {"per_file_csv": str(per_file_path), "summary_json": str(summary_path)},
     }
     output.mkdir(parents=True, exist_ok=True)
