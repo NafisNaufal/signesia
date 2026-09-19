@@ -218,6 +218,8 @@ def extract_video_to_file(
         "height": metadata.height,
         "fps": metadata.fps,
         "frames": metadata.frames,
+        "data_shape": list(pose.body.data.shape),
+        "confidence_shape": list(pose.body.confidence.shape),
         "landmarks": pose.header.total_points,
         "missing_components": missing_components,
     }
