@@ -47,6 +47,16 @@ made that is not explicit in the thesis.
   boundary missing values; the clip itself has no zero-confidence component
   samples to fill.
 
+## Stage 4 implementation notes
+
+- The real `a.mp4` normalized sequence used the reduced-layout shoulder
+  indices right=`1` and left=`0`. Its global center was
+  `[991.0129464, 637.4825335, -0.2653048]`, mean shoulder distance was
+  `541.3582764`, and the scale was `0.0018472055` for `scale_factor=1`.
+- The normalized output preserved `(35, 1, 178, 3)`, confidence values, and
+  30 fps. No zero-distance fallback was added because the thesis does not
+  specify one.
+
 ## Scientific discrepancies already identified
 
 1. The thesis alternates between 128 and 110 face-contour points in the

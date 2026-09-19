@@ -1,0 +1,17 @@
+{
+  "center": [
+    991.0129464285715,
+    637.4825334821429,
+    -0.26530483790806364
+  ],
+  "fps": 30.0,
+  "frames": 35,
+  "input": "data/pose_processed/a_interpolated.pose",
+  "landmarks": 178,
+  "left_shoulder_index": 0,
+  "mean_shoulder_distance": 541.3582763671875,
+  "output": "data/pose_processed/a_normalized.pose",
+  "right_shoulder_index": 1,
+  "scale": 0.0018472055266441133,
+  "scale_factor": 1.0
+}

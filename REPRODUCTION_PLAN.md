@@ -547,4 +547,5 @@ Stages 1 and 2 have passed their one-video gates on `data/videos/a.mp4`:
 raw extraction produced 35 frames with shape `(35, 1, 576, 3)`, and the
 literal reduction produced `(35, 1, 178, 3)` with confidence shape
 `(35, 1, 178)`. Raw and reduced overlays were inspected; interpolation,
-normalization, evaluation, and dataset gates remain pending.
+interpolation and shoulder normalization have now passed their one-video and
+synthetic gates. Evaluation and dataset gates remain pending.
