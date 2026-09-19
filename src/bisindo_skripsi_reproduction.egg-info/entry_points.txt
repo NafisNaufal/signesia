@@ -1,0 +1,4 @@
+[console_scripts]
+evaluate_bisindo = bisindo_reproduction.evaluation.cli:main
+process_poses = bisindo_reproduction.processing.cli:main
+video_to_pose = bisindo_reproduction.extraction.cli:main

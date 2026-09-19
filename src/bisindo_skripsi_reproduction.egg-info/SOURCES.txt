@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+src/bisindo_reproduction/__init__.py
+src/bisindo_reproduction/evaluation/__init__.py
+src/bisindo_reproduction/extraction/__init__.py
+src/bisindo_reproduction/processing/__init__.py
+src/bisindo_reproduction/visualization/__init__.py
+src/bisindo_skripsi_reproduction.egg-info/PKG-INFO
+src/bisindo_skripsi_reproduction.egg-info/SOURCES.txt
+src/bisindo_skripsi_reproduction.egg-info/dependency_links.txt
+src/bisindo_skripsi_reproduction.egg-info/entry_points.txt
+src/bisindo_skripsi_reproduction.egg-info/requires.txt
+src/bisindo_skripsi_reproduction.egg-info/top_level.txt
+tests/test_environment.py

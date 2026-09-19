@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bisindo-skripsi-reproduction"
+version = "0.1.0"
+description = "Faithful reproduction of the BISINDO MediaPipe Holistic skeleton pipeline"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "mediapipe==0.10.21",
+    "numpy>=1.24,<2",
+    "opencv-python>=4.8,<5",
+    "scipy>=1.10,<2",
+    "tqdm>=4.65,<5",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=7,<9",
+]
+
+[project.scripts]
+video_to_pose = "bisindo_reproduction.extraction.cli:main"
+process_poses = "bisindo_reproduction.processing.cli:main"
+evaluate_bisindo = "bisindo_reproduction.evaluation.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
