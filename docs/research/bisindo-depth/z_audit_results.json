@@ -1,0 +1,104 @@
+{
+ "upper_body": {
+  "x": {
+   "median_jitter": 1.57806396484375,
+   "median_range": 974.11796875,
+   "jitter_over_range": 0.0016199926656406316,
+   "hf_ratio": 0.6644702057361002
+  },
+  "y": {
+   "median_jitter": 1.675750732421875,
+   "median_range": 482.19763488769536,
+   "jitter_over_range": 0.00347523631635431,
+   "hf_ratio": 0.7191399142766783
+  },
+  "z": {
+   "median_jitter": 50.984745025634766,
+   "median_range": 2243.280312180519,
+   "jitter_over_range": 0.02272776377914022,
+   "hf_ratio": 1.8090241181022528
+  }
+ },
+ "face": {
+  "x": {
+   "median_jitter": 0.950775146484375,
+   "median_range": 201.66751098632824,
+   "jitter_over_range": 0.004714567764704704,
+   "hf_ratio": 0.370411805456408
+  },
+  "y": {
+   "median_jitter": 0.778900146484375,
+   "median_range": 194.03231811523438,
+   "jitter_over_range": 0.004014280476831658,
+   "hf_ratio": 0.536427649408918
+  },
+  "z": {
+   "median_jitter": 0.6971865892410278,
+   "median_range": 112.15985369682299,
+   "jitter_over_range": 0.006216008368962201,
+   "hf_ratio": 1.283462620086411
+  }
+ },
+ "left_hand": {
+  "x": {
+   "median_jitter": 5.46826171875,
+   "median_range": 408.4125854492187,
+   "jitter_over_range": 0.013389062711511163,
+   "hf_ratio": 0.8467831843436869
+  },
+  "y": {
+   "median_jitter": 5.526885986328125,
+   "median_range": 478.2742462158205,
+   "jitter_over_range": 0.011555892942297643,
+   "hf_ratio": 0.6330800583495346
+  },
+  "z": {
+   "median_jitter": 6.7343187890946865,
+   "median_range": 101.47729229182005,
+   "jitter_over_range": 0.06636281513827436,
+   "hf_ratio": 2.1368002550350327
+  }
+ },
+ "right_hand": {
+  "x": {
+   "median_jitter": 7.3914794921875,
+   "median_range": 500.9041381835939,
+   "jitter_over_range": 0.01475627556001212,
+   "hf_ratio": 0.7135607359022486
+  },
+  "y": {
+   "median_jitter": 7.3040313720703125,
+   "median_range": 620.5776489257812,
+   "jitter_over_range": 0.011769730000288567,
+   "hf_ratio": 0.5418933248516266
+  },
+  "z": {
+   "median_jitter": 6.750108003616333,
+   "median_range": 103.32877927646041,
+   "jitter_over_range": 0.06532650487969224,
+   "hf_ratio": 1.9656091915298786
+  }
+ },
+ "world_upper_body": {
+  "x": {
+   "median_jitter": 3.1846237182617188,
+   "median_range": 996.4639892578125,
+   "jitter_over_range": 0.0031959245417726473,
+   "hf_ratio": 0.790126662822832
+  },
+  "y": {
+   "median_jitter": 1.572479248046875,
+   "median_range": 268.4573463439941,
+   "jitter_over_range": 0.005857464023472622,
+   "hf_ratio": 0.7404206300579524
+  },
+  "z": {
+   "median_jitter": 0.004865795373916626,
+   "median_range": 0.42494616471230984,
+   "jitter_over_range": 0.011450380725781554,
+   "hf_ratio": 1.423886309542647
+  }
+ },
+ "hand_wrist_abs_z_max": 6.739542186551262e-07,
+ "files": 1033
+}
