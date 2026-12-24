@@ -31,3 +31,11 @@ data/pose_processed_depth/
 data/avatars/
 data/models/
 data/avatar_eval_cache/
+
+# Third-party PDFs (thesis spec, papers) and personal coursework stay local.
+docs/Skripsi.pdf
+docs/lit-review/
+docs/24515020011108*
+docs/LK0*
+docs/Template-*
+slides/
