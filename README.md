@@ -1,7 +1,9 @@
 # BISINDO Skripsi Reproduction
 
 This repository reproduces the implementation described in
-[`docs/Skripsi.pdf`](docs/Skripsi.pdf), in staged form:
+the undergraduate thesis by Naufal Afkaar (Universitas Brawijaya, 2026), in staged
+form. The thesis PDF is used locally as `docs/Skripsi.pdf` and is not included
+in this repository:
 
 ```text
 1,033 MP4 videos
