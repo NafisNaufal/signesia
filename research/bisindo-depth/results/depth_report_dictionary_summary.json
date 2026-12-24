@@ -1,0 +1,30 @@
+{
+ "clips": 1033,
+ "repaired_more_rigid_than_raw3d": 0.9922555663117134,
+ "repaired_more_rigid_than_2d": 0.904162633107454,
+ "raw_span_over_1sw": 0.9215876089060987,
+ "repaired_span_over_1sw": 0.0,
+ "flagged": 99,
+ "worst_flagged": [
+  "timur",
+  "banting",
+  "curang",
+  "pulang",
+  "film",
+  "kakak",
+  "hati",
+  "kasar",
+  "guru",
+  "rindu",
+  "dimana",
+  "pusing",
+  "fungsi",
+  "pejam",
+  "evaluasi",
+  "daerah",
+  "lemah",
+  "lebar",
+  "malas",
+  "percaya"
+ ]
+}

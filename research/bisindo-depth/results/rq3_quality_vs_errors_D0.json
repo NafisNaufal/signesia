@@ -1,0 +1,79 @@
+{
+ "clips": 1480,
+ "hard_clips": 208,
+ "mean_error": 0.1456756756756757,
+ "metrics": {
+  "completeness_rate": {
+   "spearman_rho": 0.41896944922545376,
+   "p": 5.5538921543023275e-64,
+   "within_signer_rho_mean": 0.16434682557836147,
+   "auc_hard": 0.8764400399129173,
+   "higher_means_harder": true,
+   "n": 1480
+  },
+  "temporal_consistency_loss": {
+   "spearman_rho": 0.252493982448256,
+   "p": 5.861826743929245e-23,
+   "within_signer_rho_mean": -0.012686126320105566,
+   "auc_hard": 0.6995305696661829,
+   "higher_means_harder": true,
+   "n": 1480
+  },
+  "mean_velocity": {
+   "spearman_rho": 0.36288083142685673,
+   "p": 2.7466514551954028e-47,
+   "within_signer_rho_mean": -0.002865697613339869,
+   "auc_hard": 0.7996530297532656,
+   "higher_means_harder": true,
+   "n": 1480
+  },
+  "mean_acceleration": {
+   "spearman_rho": 0.3116649305519326,
+   "p": 1.0614692375434238e-34,
+   "within_signer_rho_mean": 0.026358641315821784,
+   "auc_hard": 0.7589879656507015,
+   "higher_means_harder": true,
+   "n": 1480
+  },
+  "p95_acceleration": {
+   "spearman_rho": 0.28488757723015207,
+   "p": 4.932311857649095e-29,
+   "within_signer_rho_mean": 0.02809656888680625,
+   "auc_hard": 0.7423386852926948,
+   "higher_means_harder": true,
+   "n": 1480
+  },
+  "left_hand_missing": {
+   "spearman_rho": -0.5101056019411737,
+   "p": 7.597579269426612e-99,
+   "within_signer_rho_mean": -0.12983548707989825,
+   "auc_hard": 0.8550548802612482,
+   "higher_means_harder": false,
+   "n": 1480
+  },
+  "right_hand_missing": {
+   "spearman_rho": -0.3709574474620857,
+   "p": 1.7027128035550274e-49,
+   "within_signer_rho_mean": -0.08329121692870627,
+   "auc_hard": 0.8348451862602806,
+   "higher_means_harder": false,
+   "n": 1480
+  },
+  "any_hand_missing": {
+   "spearman_rho": -0.49741654547283304,
+   "p": 2.4573847410340184e-93,
+   "within_signer_rho_mean": -0.09722063001654932,
+   "auc_hard": 0.846860637397194,
+   "higher_means_harder": false,
+   "n": 1480
+  },
+  "hand_z_over_xy": {
+   "spearman_rho": 0.04437667667216512,
+   "p": 0.08789584652206217,
+   "within_signer_rho_mean": 0.13933099698066242,
+   "auc_hard": 0.5635847544750847,
+   "higher_means_harder": true,
+   "n": 1480
+  }
+ }
+}

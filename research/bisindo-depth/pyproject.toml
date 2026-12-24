@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bisindo-depth"
+version = "0.1.0"
+description = "Depth (z axis) restoration for MediaPipe Holistic poses and low-resource BISINDO sign recognition (dictionary vs. cross-lingual pose pretraining)"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    # Reuses the thesis-reproduction package (MediaPipe 0.10.21 extraction, reduction,
+    # interpolation, normalization) without changing its environment.
+    "bisindo-skripsi-reproduction",
+    "numpy>=1.24,<2",
+    "pandas>=2,<3",
+    "scikit-learn>=1.3,<2",
+    "torch>=2.3",
+    "tqdm>=4.65,<5",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7,<9"]
+
+[project.scripts]
+bisindo-extract = "bisindo_depth.extract_parallel:main"
+
+[tool.uv.sources]
+bisindo-skripsi-reproduction = { path = "../..", editable = true }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

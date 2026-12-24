@@ -4,6 +4,7 @@ __pycache__/
 .ruff_cache/
 .venv/
 src/*.egg-info/
+research/*/src/*.egg-info/
 .coverage
 htmlcov/
 
@@ -21,3 +22,12 @@ results/*.jsonl
 
 # macOS metadata.
 .DS_Store
+
+# External public datasets for research branches (videos/poses are local data).
+data/external/
+research/*/runs/
+research/*/.venv/
+data/pose_processed_depth/
+data/avatars/
+data/models/
+data/avatar_eval_cache/

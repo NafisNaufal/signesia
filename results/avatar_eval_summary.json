@@ -1,0 +1,367 @@
+{
+  "clips_evaluated": 1033,
+  "clips_failed": 0,
+  "total_frames": 81566,
+  "parseability_cr": {
+    "real_overall": {
+      "mean": 0.9914115381725529,
+      "std": 0.019386581692290995,
+      "median": 0.9976418018341064,
+      "p90": 1.0,
+      "n": 1033
+    },
+    "avatar_overall": {
+      "mean": 0.9965035067177004,
+      "std": 0.007877339903806116,
+      "median": 0.9991210699081421,
+      "p90": 1.0,
+      "n": 1033
+    },
+    "real_lh": {
+      "mean": 0.8806687821900078,
+      "std": 0.243233995595617,
+      "median": 0.9897959232330322,
+      "p90": 1.0,
+      "n": 1033
+    },
+    "avatar_lh": {
+      "mean": 0.9415891854595555,
+      "std": 0.178262737642274,
+      "median": 1.0,
+      "p90": 1.0,
+      "n": 1033
+    },
+    "real_rh": {
+      "mean": 0.9441904619458742,
+      "std": 0.09671287288008783,
+      "median": 0.9838709831237793,
+      "p90": 1.0,
+      "n": 1033
+    },
+    "avatar_rh": {
+      "mean": 0.970617300168127,
+      "std": 0.05742584740467519,
+      "median": 0.9882352948188782,
+      "p90": 1.0,
+      "n": 1033
+    }
+  },
+  "joint_angle_mae_deg": {
+    "arm_4joints_3d": {
+      "mean": 4.769337395095138,
+      "std": 1.6972313986261596,
+      "median": 4.4215161365815066,
+      "p90": 6.308745553770977,
+      "n": 1033
+    },
+    "finger_30joints_3d": {
+      "mean": 8.223599920404151,
+      "std": 3.6507214844468976,
+      "median": 7.273281602009706,
+      "p90": 13.131840654345943,
+      "n": 1033
+    },
+    "combined_34joints_3d": {
+      "mean": 7.770952996306013,
+      "std": 3.147760835185517,
+      "median": 6.919870734324001,
+      "p90": 12.08826034917285,
+      "n": 1033
+    },
+    "arm_4joints_2d": {
+      "mean": 7.653898861552838,
+      "std": 2.950234505214191,
+      "median": 6.9852290523699,
+      "p90": 10.781328911255205,
+      "n": 1033
+    },
+    "finger_30joints_2d": {
+      "mean": 10.172598873525137,
+      "std": 5.563759227474412,
+      "median": 8.655094576933012,
+      "p90": 17.43097680281693,
+      "n": 1033
+    }
+  },
+  "palm_normal": {
+    "angular_error_deg": {
+      "mean": 16.76023968467189,
+      "std": 5.599698332568244,
+      "median": 15.859046578578234,
+      "p90": 22.558637627176154,
+      "n": 1033
+    },
+    "cosine_similarity": {
+      "mean": 0.927512075851043,
+      "std": 0.061233538308396104,
+      "median": 0.9445203334411487,
+      "p90": 0.9740726051752057,
+      "n": 1033
+    },
+    "within_30deg": {
+      "mean": 0.9232883600255979,
+      "std": 0.08009342433151204,
+      "median": 0.9473684210526315,
+      "p90": 0.9956745311554749,
+      "n": 1033
+    },
+    "within_45deg": {
+      "mean": 0.9741560889979798,
+      "std": 0.04041346537062103,
+      "median": 0.9900990099009901,
+      "p90": 1.0,
+      "n": 1033
+    }
+  },
+  "arkit_blendshapes_51": {
+    "det_rate_real": {
+      "mean": 0.9974364809658607,
+      "std": 0.020764162791333685,
+      "median": 1.0,
+      "p90": 1.0,
+      "n": 1033
+    },
+    "det_rate_avatar": {
+      "mean": 0.9999267909002905,
+      "std": 0.0019276869423132043,
+      "median": 1.0,
+      "p90": 1.0,
+      "n": 1033
+    },
+    "per_clip_mae": {
+      "mean": 0.050501652370778555,
+      "std": 0.005170954286213838,
+      "median": 0.049735550145711176,
+      "p90": 0.05676466216802973,
+      "n": 1033
+    },
+    "per_clip_frame_pearson_r": {
+      "mean": 0.7433257129454616,
+      "std": 0.050171900493563786,
+      "median": 0.7440039790716961,
+      "p90": 0.804246754223639,
+      "n": 1033
+    },
+    "per_clip_active_temporal_r": {
+      "mean": 0.5519540622945557,
+      "std": 0.08911133954589436,
+      "median": 0.5555835373224588,
+      "p90": 0.6622611552117682,
+      "n": 1033
+    },
+    "pooled_overall_pearson_r": 0.7213119374454754,
+    "pooled_overall_mae": 0.05047415941953659,
+    "pooled_active_channels_count": 30,
+    "pooled_active_channels_mean_r": 0.563126939927227,
+    "top_channels_by_r": [
+      [
+        "eyeLookOutRight",
+        0.8641512332850391
+      ],
+      [
+        "eyeLookInLeft",
+        0.8385700382013787
+      ],
+      [
+        "eyeLookOutLeft",
+        0.8263316256667721
+      ],
+      [
+        "eyeLookInRight",
+        0.8240669220522749
+      ],
+      [
+        "eyeBlinkRight",
+        0.7753271521038454
+      ],
+      [
+        "jawOpen",
+        0.7556220231305295
+      ],
+      [
+        "mouthShrugUpper",
+        0.7469807536200287
+      ],
+      [
+        "mouthShrugLower",
+        0.7214183974893682
+      ],
+      [
+        "mouthSmileLeft",
+        0.7115063175717874
+      ],
+      [
+        "mouthSmileRight",
+        0.6942539846260076
+      ],
+      [
+        "eyeBlinkLeft",
+        0.6839775423403475
+      ],
+      [
+        "eyeSquintLeft",
+        0.6812964587375074
+      ]
+    ]
+  },
+  "gloss_retrieval_fixed_L64": {
+    "kinematics_only": {
+      "n": 1033,
+      "r_at_1": 0.9748305905130688,
+      "r_at_5": 0.9845111326234269,
+      "r_at_10": 0.9874152952565344,
+      "mrr": 0.97906865852273,
+      "median_rank": 1.0
+    },
+    "full_phonology": {
+      "n": 1033,
+      "r_at_1": 0.9767666989351403,
+      "r_at_5": 0.9874152952565344,
+      "r_at_10": 0.989351403678606,
+      "mrr": 0.981491255459859,
+      "median_rank": 1.0
+    }
+  },
+  "worst_20_outliers": [
+    {
+      "stem": "i",
+      "all34_mae_deg": 12.63,
+      "palm_err_deg": 57.36,
+      "arkit_frame_r": 0.796,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "baik",
+      "all34_mae_deg": 11.34,
+      "palm_err_deg": 50.94,
+      "arkit_frame_r": 0.78,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "kuat",
+      "all34_mae_deg": 19.86,
+      "palm_err_deg": 40.54,
+      "arkit_frame_r": 0.716,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "j",
+      "all34_mae_deg": 12.91,
+      "palm_err_deg": 44.83,
+      "arkit_frame_r": 0.796,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "dataset",
+      "all34_mae_deg": 7.36,
+      "palm_err_deg": 48.29,
+      "arkit_frame_r": 0.767,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "isi",
+      "all34_mae_deg": 17.41,
+      "palm_err_deg": 35.63,
+      "arkit_frame_r": 0.754,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "sederhana",
+      "all34_mae_deg": 5.52,
+      "palm_err_deg": 47.19,
+      "arkit_frame_r": 0.712,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "sulit",
+      "all34_mae_deg": 9.34,
+      "palm_err_deg": 42.38,
+      "arkit_frame_r": 0.687,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "maksud",
+      "all34_mae_deg": 4.95,
+      "palm_err_deg": 45.02,
+      "arkit_frame_r": 0.667,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "beres",
+      "all34_mae_deg": 23.64,
+      "palm_err_deg": 26.3,
+      "arkit_frame_r": 0.781,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "kalah",
+      "all34_mae_deg": 21.08,
+      "palm_err_deg": 27.87,
+      "arkit_frame_r": 0.736,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "cek",
+      "all34_mae_deg": 5.64,
+      "palm_err_deg": 41.53,
+      "arkit_frame_r": 0.746,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "sah",
+      "all34_mae_deg": 9.66,
+      "palm_err_deg": 36.69,
+      "arkit_frame_r": 0.761,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "bayi",
+      "all34_mae_deg": 6.05,
+      "palm_err_deg": 39.86,
+      "arkit_frame_r": 0.655,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "bidang",
+      "all34_mae_deg": 8.41,
+      "palm_err_deg": 37.26,
+      "arkit_frame_r": 0.749,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "donor",
+      "all34_mae_deg": 11.14,
+      "palm_err_deg": 34.45,
+      "arkit_frame_r": 0.769,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "gempa",
+      "all34_mae_deg": 6.32,
+      "palm_err_deg": 37.57,
+      "arkit_frame_r": 0.803,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "kabel",
+      "all34_mae_deg": 11.73,
+      "palm_err_deg": 31.81,
+      "arkit_frame_r": 0.691,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "luka",
+      "all34_mae_deg": 15.41,
+      "palm_err_deg": 27.51,
+      "arkit_frame_r": 0.794,
+      "retrieval_rank_full": 1
+    },
+    {
+      "stem": "uji",
+      "all34_mae_deg": 11.81,
+      "palm_err_deg": 30.79,
+      "arkit_frame_r": 0.682,
+      "retrieval_rank_full": 1
+    }
+  ]
+}
