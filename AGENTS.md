@@ -50,4 +50,4 @@ Save per-file evaluation in `results/per_file.csv` and aggregate metrics in `res
 
 ## Research beyond the reproduction
 
-`research/bisindo-depth/` is a separate `uv` project (package `bisindo_depth`) for the user-requested follow-up work: depth (z) restoration for MediaPipe poses and low-resource BISINDO sign recognition. It reuses `bisindo_reproduction` but must not change it. No publication venue is targeted. Its README explains the code; `docs/research/bisindo-depth/study_notes.md` records the design and results.
+`research/bisindo-depth/` is a separate `uv` project (package `bisindo_depth`) for the user-requested follow-up work: depth (z) restoration for MediaPipe poses and low-resource BISINDO sign recognition. It reuses `bisindo_reproduction` but must not change it. No conference or publication is targeted yet. Its README explains the code; `docs/research/bisindo-depth/study_notes.md` records the design and results.

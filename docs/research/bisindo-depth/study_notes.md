@@ -1,11 +1,10 @@
 # BISINDO depth restoration and low-resource sign recognition: study notes
 
-No publication venue is targeted. This file records the study design, constraints and results.
+No conference or publication is targeted yet. This file records the study design, constraints and results.
 Code: `research/bisindo-depth` (package `bisindo_depth`).
 
 ## Constraints (from user)
 - No new data collection or own data release; external public data allowed. The thesis corpus may be used (user confirmed); attribute the corpus to Akmal et al. (2026, IEEE CSPA) **and cite the thesis (Afkaar, 2026) for the methods it introduced** (576→178 reduction, spline interpolation + fallback, shoulder normalization, CR). Note: that paper reports 1,020 clips; we use 1,033 — state the actual count.
-- Authors: user + supervisors (who supervised the thesis).
 - Compute: RTX 3060 (SSH, Claude can run jobs) + A100 (JupyterLab, user runs manually).
 
 ## Study: low-resource BISINDO sign recognition — dictionary vs. cross-lingual pretraining
@@ -20,7 +19,7 @@ Models: one small pose transformer (SPOTER-style) and one ST-GCN-style baseline;
 
 ## Design decisions (2026-10-02/03)
 - RQ1 is controlled: a size-matched ASL arm (1,033 clips, 1/gloss); the same masked-pose self-supervised objective for all sources; re-extraction of the matched ASL subset with MediaPipe 0.10.21 on a shared keypoint subset; learning curves (k = 1/2/5/10); ≥3 seeds; RQ2 trimmed to interpolation on/off + MediaPipe vs. RTMPose.
-- Light method contribution: two-stage pretraining (foreign SSL → continued SSL on the BISINDO dictionary), with P0–P4 as its controlled analysis; add ≥1 public pretrained sign encoder (SignRep / SHuBERT / Logos, if checkpoints allow) as a reference arm. Position against Logos (EMNLP 2025) and Artiaga et al. (EMNLP-F 2025).
+- Light method contribution: two-stage pretraining (foreign SSL → continued SSL on the BISINDO dictionary), with P0–P4 as its controlled analysis; add ≥1 public pretrained sign encoder (SignRep / SHuBERT / Logos, if checkpoints allow) as a reference arm.
 
 ## Risks
 - Novelty vs. Icelandic ISLR transfer study (Ingimundarson et al., 2026 preprint) → differentiate via the in-language dictionary arm and the pipeline/quality-metric analysis.
