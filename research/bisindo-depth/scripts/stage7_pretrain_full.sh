@@ -42,5 +42,5 @@ done
 wait
 for ref in D0/scratch D8/scratch; do
   uv run --frozen python -m bisindo_depth.summarize runs/finetune --reference "$ref" \
-    --out "runs/finetune/summary_stage7_${ref%%/*}.json" > "runs/logs/stage7_summary_${ref%%/*}.txt"
+    --out "runs/finetune/summary_stage7_${ref%%/*}.json" 
 done

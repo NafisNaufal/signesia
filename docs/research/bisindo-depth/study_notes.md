@@ -1,7 +1,7 @@
 # BISINDO depth restoration and low-resource sign recognition: study notes
 
 No publication venue is targeted. This file records the study design, constraints and results.
-Code: `research/bisindo-depth` (package `bisindo_depth`). Supersedes `docs/research/icmr2027/` (too ambitious; required new data collection).
+Code: `research/bisindo-depth` (package `bisindo_depth`).
 
 ## Constraints (from user)
 - No new data collection or own data release; external public data allowed. The thesis corpus may be used (user confirmed); attribute the corpus to Akmal et al. (2026, IEEE CSPA) **and cite the thesis (Afkaar, 2026) for the methods it introduced** (576→178 reduction, spline interpolation + fallback, shoulder normalization, CR). Note: that paper reports 1,020 clips; we use 1,033 — state the actual count.
@@ -41,7 +41,7 @@ Models: one small pose transformer (SPOTER-style) and one ST-GCN-style baseline;
 Signer 0 covers only labels 0–11 (120 clips); signers 1–2 have 420 clips (some glosses have 15 samples), signers 3–4 have 320; every gloss has exactly 50 clips. The original paper therefore reports 4 signer-independent folds. **Our protocol: hold out signers 1–4 (4 folds), signer 0 always in training** — directly comparable to the published SPOTER/Siformer per-signer results.
 
 ## Update 2026-10-03 — depth (z-axis) becomes a second main contribution (RQ4)
-Prompted by the supervisor ("the skeleton z axis performs badly"). Audit (`z_audit_results.json`, module `bisindo_depth.z_audit` (research/bisindo-depth), 1,033 dictionary clips, z in x units): z jitter relative to motion is 8.9x (upper body), 5.3x/4.9x (left/right hand), 1.4x (face) worse than x/y; second/first-difference energy ratio 1.8–2.1 for z vs 0.6–0.7 for x/y. The thesis metrics evaluate x,y only; extraction stores x,y in pixels but z raw, so after shoulder normalization hand z is ~11,000x smaller than x (lost); hand z is wrist-relative (wrist z ≡ 0); pose-world x,y were scaled by W,H.
+Prompted by the supervisor ("the skeleton z axis performs badly"). Audit (`research/bisindo-depth/results/z_audit_dictionary.json`, module `bisindo_depth.z_audit` (research/bisindo-depth), 1,033 dictionary clips, z in x units): z jitter relative to motion is 8.9x (upper body), 5.3x/4.9x (left/right hand), 1.4x (face) worse than x/y; second/first-difference energy ratio 1.8–2.1 for z vs 0.6–0.7 for x/y. The thesis metrics evaluate x,y only; extraction stores x,y in pixels but z raw, so after shoulder normalization hand z is ~11,000x smaller than x (lost); hand z is wrist-relative (wrist z ≡ 0); pose-world x,y were scaled by W,H.
 Experiments: D0 2D · D1 3D as stored by thesis · D2 z rescaled to x units · D3 + depth anchoring (hand z = pose wrist z + relative hand z) · D4 D3 + masked-Gaussian smoothing of z (3 strengths) · D5 D3 + smoothing all axes (control) · D6 single-axis inputs (x / y / z). Run for P0 and the best pretrained arm, 4 folds x 3 seeds. Audit repeated on WL-BISINDO and ASL Citizen; per-landmark and speed-stratified; clip-level z noise vs errors.
 
 ## Update 2026-10-05 — depth on the 1,033-clip dictionary (label-free; user asked to focus here)
